@@ -2,6 +2,10 @@
 
 A hands-on cybersecurity project where I deployed a fully functional **SIEM (Security Information and Event Management)** system using **Wazuh 4.12.0**, monitored a Windows endpoint from a Linux server, and configured **File Integrity Monitoring (FIM)** to detect real-time file changes.
 
+<img width="1600" height="900" alt="Image" src="https://github.com/user-attachments/assets/a0953f4f-50ae-42be-9ca2-9fbb47d6622b" />
+
+<img width="1600" height="735" alt="Image" src="https://github.com/user-attachments/assets/c3dd38c3-51b9-4920-8063-1f3e351d1182" />
+
 ---
 
 ## 📌 Project Overview
